@@ -1,0 +1,10 @@
+# Corrida T22 (Tontiwachwuthikul et al., 1992), digitalizada a mano de las Figs. 3 y 5 de Khan et al. (2011).
+# Precision aproximada: +-3 % de la escala de cada figura. z se mide desde el fondo de la columna.
+z_m,y_CO2_pct_molar,C_MEA_libre_mol_m3,T_liquido_C
+0.00,19.10,330,47.0
+1.10,12.90,1250,45.0
+2.20,5.30,2250,29.0
+3.25,1.20,2800,21.0
+4.35,1.00,2970,19.0
+5.45,0.05,3000,19.0
+6.55,0.05,3000,19.0
